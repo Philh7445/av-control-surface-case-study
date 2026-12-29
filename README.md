@@ -49,6 +49,13 @@ The prototype keeps simulated controls separate from the equipment integration b
 
 The project demonstrates translating real operator needs into a control-system interface, managing requirements across collaborators, iterating on interaction design, and separating interface validation from hardware commissioning. These are directly relevant to DSP/control-system design and AV integration engineering.
 
+## Author qualifications
+
+- Q-SYS Level 1
+- Q-SYS Control 101 Training — earned December 29, 2026; expires December 29, 2029.
+
+These qualifications are listed as related professional credentials, not as a claim that this prototype was implemented in Q-SYS.
+
 ## Repository scope
 
 This is a portfolio case study, not distributable production software. No church source code, live network configuration, device addresses, credentials, console settings or proprietary operational details are included. Images are illustrative reconstructions using synthetic example data. Hardware brands and implementation details are intentionally generalized.
