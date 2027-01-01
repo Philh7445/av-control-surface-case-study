@@ -4,9 +4,31 @@
 
 A tablet-oriented interface for a multipurpose venue that gives occasional operators a guided way to configure microphones and presentation sources, while retaining a separate workflow for trained technical staff. The goal was to reduce the number of decisions a volunteer has to make at the console without removing advanced control.
 
-![Illustrative control surface, reconstructed with generic data](assets/control-surface.svg)
+[![Chapel Control home screen with Simple Mode for sound and screens and Advanced Mode for the soundboard and presets](assets/chapel/mode-selection.jpg)](assets/chapel/mode-selection.jpg)
 
-*Illustration only. Generic names and levels replace venue-specific content; this is not a screenshot of an operational console.*
+## Chapel Control screenshots
+
+In **Simple Mode**, a volunteer sees only the audio controls needed for the event. This example uses two microphones, booth music and sound from a stage laptop. In **Advanced Mode**, a technician mixes audio at the console and uses the tablet to preview one of six presets or select a screen source.
+
+| Simple Mode · Audio and screens | Advanced Mode · Matrix presets |
+| :--- | :--- |
+| [![Two microphone faders, booth music, device sound and Stage selected as the screen source](assets/chapel/simple-mixer.jpg)](assets/chapel/simple-mixer.jpg) | [![Six matrix presets with Preset 2 selected and manual screen sources alongside](assets/chapel/advanced-presets.jpg)](assets/chapel/advanced-presets.jpg) |
+
+### Guided setup
+
+A presenter can show slides without sending laptop audio to the speakers. If the event doesn’t need screens, the panel goes straight from step 3 to review.
+
+| 1. Choose microphones | 2. Add music |
+| :--- | :--- |
+| [![Choose one to four microphones or no microphones](assets/chapel/microphones.jpg)](assets/chapel/microphones.jpg) | [![Choose whether to play music from the booth](assets/chapel/music.jpg)](assets/chapel/music.jpg) |
+| **3. Use the chapel screens?** | **4. Choose a source** |
+| [![Choose whether to show slides, photos or video on the chapel screens](assets/chapel/screens.jpg)](assets/chapel/screens.jpg) | [![Choose a device on stage, in the sound booth or connected wirelessly](assets/chapel/source.jpg)](assets/chapel/source.jpg) |
+| **5. Include device audio?** | **6. Review before starting** |
+| [![Choose whether the laptop’s audio plays through the chapel speakers](assets/chapel/device-audio.jpg)](assets/chapel/device-audio.jpg) | [![Review two microphones, music and the stage source before applying the setup](assets/chapel/review.jpg)](assets/chapel/review.jpg) |
+
+*Select a screenshot for a larger view. These are browser captures of the offline tablet prototype with example levels. Venue branding, contact details and equipment labels have been omitted or generalized for public viewing. No equipment was connected.*
+
+[Earlier concept illustration](assets/control-surface.svg)
 
 ## My contribution
 
@@ -17,12 +39,12 @@ A tablet-oriented interface for a multipurpose venue that gives occasional opera
 | Challenge | Design response |
 |---|---|
 | Occasional operators need fast setup | A guided setup flow asks which microphones and presentation functions are needed; irrelevant controls stay out of the way. |
-| Audio controls must be understandable at a glance | Large touch targets, decibel-based faders, clear muted/live state, and dedicated volume/mute controls. |
-| Accidental source changes can interrupt an event | Intentional source switching with a press-and-hold interaction. |
+| Audio controls must be understandable at a glance | Color-changing faders show percentage levels, with a separate mute button for each input. |
+| Accidental source changes can interrupt an event | A confirmation prompt precedes source changes. In Simple Mode, changing the source mutes device audio. |
 | Experienced operators need access without surprise level changes | Separate Simple and Advanced workflows, with careful handoff between them. |
 | Shutting down should be orderly | Explicit shutdown confirmation and a return to the setup workflow. |
 
-The parallel design iterations also explored a separate booth-music option and read-only console state capture. These were design and integration explorations, not a claim that every feature was included in the delivered interface.
+The illustrated workflow keeps booth music separate from presentation audio. Matrix presets are previews only.
 
 ## Conceptual architecture
 
@@ -58,7 +80,7 @@ These qualifications are listed as related professional credentials, not as a cl
 
 ## Repository scope
 
-This is a portfolio case study, not distributable production software. No church source code, live network configuration, device addresses, credentials, console settings or proprietary operational details are included. Images are illustrative reconstructions using synthetic example data. Hardware brands and implementation details are intentionally generalized.
+This is a portfolio case study, not distributable production software. No church source code, live network configuration, device addresses, credentials, console settings or proprietary operational details are included. The screenshots show simulated controls. The earlier concept illustration uses synthetic data.
 
 ---
 Design direction and project leadership: Phil Holland. Collaborative implementation with a technical teammate and AI-assisted development tools. No affiliation with or endorsement by equipment manufacturers is implied.
